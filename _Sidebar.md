@@ -4,5 +4,4 @@
 
 ### **Verkefni**
 
-* ![mynd](https://github.com/pallrun/simon-says/blob/master/verkefni.png)
-* ![mynd](https://github.com/pallrun/simon-says/blob/master/verkefnii.png)
+* [Verkefni](https://github.com/pallrun/simon-says/wiki/Verkefni---simon-says)
